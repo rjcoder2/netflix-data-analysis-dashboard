@@ -1,7 +1,7 @@
-# netflix-data-analysis-dashboard
-Netflix Data Analysis Dashboard using Python and Power BI
 
 # 📊 Netflix Data Analysis Dashboard
+
+Netflix Data Analysis Dashboard using Python and Power BI
 
 ## 🔹 Tools Used
 - Python (Pandas)
